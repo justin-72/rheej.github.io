@@ -154,3 +154,16 @@ a {
   display: inline-block;
   padding: 2px 10px;
 }
+
+.site-link {
+  display: inline-block;
+  background-color: black;
+  color: #ede6d3;
+  padding: 12px 24px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.site-link:hover {
+  background-color: #e32222;
+}
