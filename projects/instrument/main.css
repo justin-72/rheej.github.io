@@ -6,10 +6,15 @@ body {
         justify-content: center;
         align-items: center;
         background:
-          radial-gradient(circle at 20% 25%, rgba(255, 190, 80, 0.55), transparent 35%),
-          radial-gradient(circle at 80% 70%, rgba(90, 40, 160, 0.65), transparent 45%),
-          radial-gradient(circle at 50% 100%, rgba(20, 40, 110, 0.8), transparent 50%),
           linear-gradient(160deg, #8b0a1a, #c1122b 45%, #5a0b2e);
+
+.album-cover {
+        width: 300px;
+        max-width: 80%;
+        border: 6px solid #c9a227;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.7);
+        margin-bottom: 20px;
+}
 
 .sound-button {
         border: 5px solid;
