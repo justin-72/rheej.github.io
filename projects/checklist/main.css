@@ -1,0 +1,108 @@
+body {
+  font-family: "Courier New", monospace;
+  background-color: #ede6d3;
+  color: black;
+  margin: 0;
+  text-align: center;
+  transition: background-color 1s;
+}
+
+h1 {
+  font-family: Impact, sans-serif;
+}
+
+.wrapper {
+  padding: 40px 20px;
+}
+
+.title {
+  font-size: 60px;
+  background-color: black;
+  color: #ede6d3;
+  display: inline-block;
+  padding: 10px 24px;
+  margin-bottom: 10px;
+}
+
+.greeting {
+  display: inline-block;
+  font-size: 24px;
+  font-weight: bold;
+  background-color: #ffde3b;
+  padding: 4px 14px;
+  margin: 10px 0px;
+}
+
+.date {
+  font-size: 20px;
+  margin: 10px 0px;
+}
+
+.timeleft {
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+.task {
+  background-color: white;
+  border: 4px solid black;
+  box-shadow: 7px 7px 0px black;
+  max-width: 600px;
+  margin: 0px auto 24px auto;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+}
+
+.check {
+  background-color: white;
+  border: 4px solid black;
+  font-size: 24px;
+  width: 50px;
+  height: 50px;
+  margin-right: 18px;
+  cursor: pointer;
+}
+
+.check:hover {
+  background-color: #ffde3b;
+}
+
+input {
+  font-family: "Courier New", monospace;
+  font-size: 22px;
+  border: none;
+  width: 100%;
+}
+
+.done input {
+  background-color: #ffde3b;
+  text-decoration: line-through;
+}
+
+.done .check {
+  background-color: #e32222;
+  color: white;
+}
+
+.bar {
+  background-color: white;
+  border: 4px solid black;
+  box-shadow: 7px 7px 0px black;
+  max-width: 600px;
+  height: 30px;
+  margin: 40px auto 0px auto;
+}
+
+.fill {
+  background-color: #e32222;
+  width: 0%;
+  height: 100%;
+  transition: width 0.5s;
+}
+
+.message {
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 30px;
+}
